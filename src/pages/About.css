@@ -1,0 +1,117 @@
+.about {
+  padding-top: 80px;
+  background-color: var(--color-background);
+}
+
+.about-header {
+  background-color: var(--color-background);
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.about-text {
+  font-size: var(--font-size-lg);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-muted);
+}
+
+.about-text p {
+  margin-bottom: var(--spacing-lg);
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
+.skills {
+  background-color: var(--color-background);
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--spacing-xl);
+  margin-top: var(--spacing-xl);
+}
+
+.skill-category {
+  background-color: var(--color-background-light);
+  padding: var(--spacing-xl);
+  border-radius: 8px;
+  transition: var(--transition);
+}
+
+.skill-category:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border-color: var(--color-primary);
+}
+
+.skill-category:active {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.skill-category h3 {
+  color: var(--color-primary);
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-lg);
+  text-align: center;
+  font-weight: 600;
+}
+
+.skill-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+.skill-item {
+  color: var(--color-text);
+  font-size: var(--font-size-base);
+  padding: var(--spacing-sm);
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  transition: var(--transition);
+}
+
+.skill-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .about-text {
+    font-size: var(--font-size-base);
+    padding: 0;
+  }
+
+  .skills-grid {
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-lg);
+  }
+
+  .skill-category {
+    padding: var(--spacing-lg);
+  }
+
+  .skill-category h3 {
+    font-size: var(--font-size-lg);
+    margin-bottom: var(--spacing-md);
+  }
+
+  .skill-list {
+    gap: var(--spacing-sm);
+  }
+
+  .skill-item {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-xs);
+  }
+} 
